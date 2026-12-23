@@ -73,6 +73,8 @@
     "enabled": true,
     "labels": ["security"]
   },
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "🤖 Dependency Updates Dashboard"
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "🤖 Dependency Updates Dashboard"
+  }
 }
